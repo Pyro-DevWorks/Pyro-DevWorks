@@ -9,7 +9,15 @@ I wrote a salary calculator that accepted a `months` argument and multiplied the
 <details>
 <summary><strong>What happens with six months?</strong></summary>
 
-At 1,000 per month, the function would still return 12,000. The expected result is 6,000. Changing just one input exposes the bug.
+At 1,000 per month, a hardcoded multiplier passes one of these cases.
+
+| Months | Expected total | With a hardcoded 12 |
+| ---: | ---: | ---: |
+| 12 | 12,000 | 12,000 |
+| 6 | 6,000 | 12,000 |
+| 1 | 1,000 | 12,000 |
+
+The six-month case exposes the bug without changing the monthly salary.
 
 </details>
 
